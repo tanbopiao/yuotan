@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.tanbopiao/yuotan",
+  "description": "Yuotan — local-first credential scanning and DLP guard: regex pattern library (36 builtin + custom), four disposal tiers off/detect/redact/block, pure stdlib single file with CLI and MCP stdio (redup of solongate/agent-security patterns, Apache-2.0).",
+  "title": "钥探 yuotan",
+  "version": "0.1.0",
+  "websiteUrl": "https://github.com/tanbopiao/yuotan",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "yuotan",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/tanbopiao/yuotan",
+    "source": "github"
+  }
+}
