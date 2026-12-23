@@ -23,6 +23,15 @@ yuotan block payload.txt         # 有命中即拒绝，exit 1
 
 MCP 入口：`yuotan --mcp`（stdio，五工具 yao_ 前缀：scan / redact / block / patterns / custom）。
 
+## Agent 一键接入
+
+```bash
+pip install yuotan
+```
+
+- 自装手册：[docs/agent-setup.md](docs/agent-setup.md)
+- 技能卡：[SKILL.md](SKILL.md)
+
 ## 模式纪律
 
 - 模式清单对齐上游 `solongate/agent-security`（Apache-2.0）命名与形态，仅作公开文档事实的复刻，无源码血缘。

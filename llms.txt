@@ -1,0 +1,13 @@
+# yuotan
+
+> 钥探 yuotan 的模式库以各厂商文档公布的前缀为识别依据，误报难免、出域前人工复核。
+
+## 产品
+
+- yuotan: 本地优先的凭据扫描与防泄漏工具：25+ 平台密钥模式库、off/detect/redact/block 四档处置、自定义模式扩展，纯标准库单文件。
+
+## 文档
+
+- [README](README.md): 完整介绍与用法
+- [Agent 自装手册](docs/agent-setup.md): 环境确认 → 安装 → 验证 → MCP 接入 → 自检 → 常见问题
+- [证据包](docs/EVIDENCE.md): 声称即对账表与一键复现
